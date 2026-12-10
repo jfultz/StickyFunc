@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.sublime-workspace
+*.sublime-project
+.DS_Store
+Thumbs.db

@@ -1,0 +1,37 @@
+{
+    // How to show the enclosing function: "annotation" (clickable box at the
+    // right end of the first fully visible line), "status" (status bar), or both.
+    "display": ["annotation"],
+
+    // Color of the annotation box.
+    "annotation_color": "#fabd2f",
+
+    // After clicking the annotation, how many lines of context to leave above
+    // the function header.
+    "jump_context_lines": 5,
+
+    // Whether clicking the annotation also moves the cursor to the function.
+    "jump_moves_cursor": true,
+
+    // Only views whose scope at point 0 matches this selector are considered.
+    // "source" means every programming language. To restrict it, e.g.:
+    //     "source.c++ | source.c"
+    "syntax_selector": "source",
+
+    // Selector that covers a whole function (declaration and body).
+    "function_selector": "meta.function",
+
+    // How often to check for scrolling, in milliseconds. Sublime has no scroll
+    // event, so the plugin polls the active view.
+    "poll_ms": 80,
+
+    // Truncate the displayed header to this many characters.
+    "max_length": 200,
+
+    // Show the header even when it is still on screen (mainly for debugging).
+    "always_show": false
+
+    // To disable the plugin for one language, put this in that language's
+    // syntax-specific settings (Preferences > Settings - Syntax Specific):
+    //     "sticky_func_enabled": false
+}
