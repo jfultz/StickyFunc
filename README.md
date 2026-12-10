@@ -1,5 +1,9 @@
 # StickyFunc
 
+[![Tests](https://github.com/jfultz/StickyFunc/actions/workflows/tests.yml/badge.svg)](https://github.com/jfultz/StickyFunc/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+![Sublime Text 4](https://img.shields.io/badge/Sublime%20Text-4-orange)
+
 A Sublime Text 4 plugin that shows which function you are inside of when its
 header has scrolled off the top of the view, similar to VS Code's *sticky
 scroll*.
@@ -39,7 +43,7 @@ folder (Preferences > Browse Packages...), using the folder name `StickyFunc`:
 
 ```
 cd <Sublime Packages folder>
-git clone <repository URL> StickyFunc
+git clone https://github.com/jfultz/StickyFunc.git StickyFunc
 ```
 
 Sublime loads it immediately; no restart is needed. The folder name matters:
@@ -128,6 +132,9 @@ implements just the parts of Sublime's API the plugin uses:
 ```
 python -m unittest discover -s tests -v
 ```
+
+The same tests run on GitHub Actions for every push and pull request (Python 3.8,
+the version Sublime Text 4 uses, on Windows; Python 3.12 on Linux and macOS).
 
 They cover choosing the first fully visible line, deciding whether the header is
 off screen, header extraction and cleanup, the annotation HTML, per-language
